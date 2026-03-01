@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Transvias Transporte — Baixar Aplicativo</title>
+  <meta name="description" content="Baixe o aplicativo oficial da Transvias Transporte. Página exclusiva para celular.">
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a33;
+      --text:#eef3ff;
+      --muted:#a7b3d1;
+      --brand:#41d1ff;
+      --brand2:#7c5cff;
+      --ok:#35d07f;
+      --warn:#ffcc66;
+      --danger:#ff6b6b;
+      --border:rgba(255,255,255,.15);
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu;
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(65,209,255,.18), transparent 60%),
+        radial-gradient(900px 500px at 80% 0%, rgba(124,92,255,.22), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      padding-bottom:90px; /* espaço pro botão fixo */
+    }
+
+    .wrap{
+      max-width:720px;
+      margin:0 auto;
+      padding:20px 14px 30px;
+    }
+
+    /* HEADER */
+    header{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-bottom:18px;
+    }
+
+    .logo{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+      background:linear-gradient(135deg,var(--brand),var(--brand2));
+    }
+
+    h1{
+      margin:0;
+      font-size:20px;
+    }
+
+    header p{
+      margin:4px 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* CARD */
+    .card{
+      background:rgba(255,255,255,.05);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:16px;
+      margin-bottom:16px;
+      box-shadow:0 14px 35px rgba(0,0,0,.35);
+    }
+
+    h2{
+      margin:0 0 6px;
+      font-size:18px;
+    }
+
+    p{
+      margin:0;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    /* VIDEO */
+    .video{
+      width:100%;
+      aspect-ratio:16/9;
+      margin-top:12px;
+      border-radius:14px;
+      overflow:hidden;
+      border:1px solid var(--border);
+      background:#000;
+    }
+
+    iframe{
+      width:100%;
+      height:100%;
+      border:0;
+    }
+
+    /* NOTES */
+    .note{
+      margin-top:12px;
+      padding:12px;
+      border-radius:14px;
+      font-size:13px;
+      line-height:1.4;
+      border:1px solid rgba(255,204,102,.3);
+      background:rgba(255,204,102,.08);
+      color:#ffe8bf;
+    }
+
+    .ok{
+      border-color:rgba(53,208,127,.35);
+      background:rgba(53,208,127,.1);
+      color:#d9ffea;
+    }
+
+    .danger{
+      border-color:rgba(255,107,107,.35);
+      background:rgba(255,107,107,.12);
+      color:#ffe0e0;
+    }
+
+    /* WHATSAPP */
+    .support{
+      margin-top:12px;
+      text-align:center;
+    }
+
+    .support a{
+      display:inline-block;
+      padding:12px 18px;
+      border-radius:14px;
+      text-decoration:none;
+      font-weight:800;
+      font-size:15px;
+      color:#fff;
+      background:linear-gradient(135deg,#25d366,#128c7e);
+    }
+
+    /* MOBILE BAR */
+    .mobile-bar{
+      position:fixed;
+      bottom:0;
+      left:0;
+      width:100%;
+      padding:10px;
+      background:rgba(11,18,32,.96);
+      backdrop-filter:blur(10px);
+      border-top:1px solid rgba(255,255,255,.2);
+      z-index:9999;
+    }
+
+    .mobile-bar a{
+      display:block;
+      width:100%;
+      text-align:center;
+      padding:16px;
+      border-radius:16px;
+      font-size:17px;
+      font-weight:900;
+      color:#fff;
+      text-decoration:none;
+      background:linear-gradient(135deg,var(--brand),var(--brand2));
+    }
+
+    footer{
+      text-align:center;
+      margin-top:10px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    /* DESKTOP WARNING */
+    @media (min-width: 900px){
+      body::before{
+        content:"Esta página foi feita para uso no celular.";
+        position:fixed;
+        inset:0;
+        background:#000;
+        color:#fff;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:22px;
+        z-index:99999;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header>
+      <div class="logo"></div>
+      <div>
+        <h1>Transvias Transporte</h1>
+        <p>Download do aplicativo oficial</p>
+      </div>
+    </header>
+
+    <!-- VIDEO TUTORIAL -->
+    <div class="card">
+      <h2>Assista antes de baixar</h2>
+      <p>Veja o vídeo e siga as orientações.</p>
+
+      <div class="video">
+        <!-- COLE AQUI O LINK EMBED DO VÍDEO -->
+        <iframe id="video" src="" allowfullscreen></iframe>
+      </div>
+
+      <div class="note ok">
+        ✅ Baixe o aplicativo somente pelo site oficial da Transvias.
+      </div>
+    </div>
+
+    <!-- DOWNLOAD INFO -->
+    <div class="card">
+      <h2>Baixar aplicativo</h2>
+      <p>
+        Siga atentamente as instruções apresentadas no vídeo tutorial acima para realizar o download correto do aplicativo e acompanhar o rastreamento da sua encomenda em tempo real.
+         Após concluir as etapas, basta clicar no botão “Baixar aplicativo” para finalizar.
+      </p>
+
+      <div class="note">
+         ⚠️ Apps fora da Play Store podem gerar avisos no Android.
+         Esse aviso é normal e acontece porque o <b>aplicativo ainda não se</b> encontra na Play Store.
+      </div>
+
+    
+
+      <div class="support">
+        <a id="btnZap" href="#" target="_blank">
+          💬 Falar com o suporte
+        </a>
+      </div>
+    </div>
+
+    <!-- COMUNICADOS -->
+    <div class="card">
+      <h2>Comunicados</h2>
+      <p id="comunicado"></p>
+    </div>
+
+    <footer>
+      © <span id="ano"></span> Transvias Transporte
+    </footer>
+
+  </div>
+
+  <!-- BOTÃO FIXO -->
+  <div class="mobile-bar">
+    <a id="btnDownload" href="#" download>
+      ⬇️ Baixar aplicativo
+    </a>
+  </div>
+
+  <script>
+    /* ===== CONFIGURE AQUI ===== */
+    const APK_URL = "Transvias_Rastreio.apk";
+    const VIDEO_EMBED_URL = "https://www.youtube.com/embed/SEU_VIDEO_ID";
+    const WHATSAPP_NUM = "5511964467165";
+    const WHATSAPP_MSG = "Olá! Preciso de ajuda para instalar o aplicativo da Transvias.";
+    const COMUNICADO = "Atendimento de segunda a sexta, das 9h às 18h. Em feriados, o suporte pode demorar um pouco mais.";
+    /* ========================= */
+
+    document.getElementById("video").src = VIDEO_EMBED_URL;
+    document.getElementById("btnDownload").href = APK_URL;
+    document.getElementById("btnZap").href =
+      `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(WHATSAPP_MSG)}`;
+    document.getElementById("comunicado").textContent = COMUNICADO;
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
